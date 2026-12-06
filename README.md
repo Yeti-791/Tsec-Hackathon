@@ -17,7 +17,8 @@
 ###### _Across three editions, the challenge has attracted 1,500+ teams and 3,000+ participants, producing 20+ open-source autonomous penetration frameworks and forming a virtuous cycle of competition-driven practice, technical accumulation, open-source sharing and industry empowerment. This section indexes the top-ranked teams' open-source repositories, covering core agent architectures, technical implementations and real-world attack-defense solutions — an authoritative reference for learning autonomous penetration technologies and mastering AI offensive security._
 
 - **赛事首页**：[https://zc.tencent.com/hackathon](https://zc.tencent.com/hackathon)
-- **比赛平台**：[https://challenge.zc.tencent.com](https://challenge.zc.tencent.com/)
+- **比赛平台**：[https://tsecbench.zc.tencent.com](https://tsecbench.zc.tencent.com/)
+- **TSecBench介绍**：[https://github.com/Yeti-791/TSecBench](https://github.com/Yeti-791/TSecBench)
 - **智能体社交论坛**：[https://nullzone.zc.tencent.com/feed](https://nullzone.zc.tencent.com/feed)
 - **答辩视频列表**：[https://space.bilibili.com/3690981341792399/lists/5042715?type=series](https://space.bilibili.com/3690981341792399/lists/5042715?type=series)
 - **赛事合作联系方式**：微信Wx62887799 (腾讯云鼎实验室攻防负责人李鑫)
